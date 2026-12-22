@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>Tài Xỉu Online 30s - VIP Casino</title>
     <style>
         /* ================= DESIGN TOKENS & RESET ================= */
@@ -161,12 +161,12 @@
         }
         .unread-dot.show { display: flex; }
 
-        /* ================= MAIN WORKSPACE (2 COLUMNS ON DESKTOP) ================= */
+        /* ================= MAIN WORKSPACE (2 COLUMNS ON DESKTOP & LANDSCAPE) ================= */
         .workspace {
             flex: 1;
             min-height: 0;
             display: grid;
-            grid-template-columns: minmax(0, 1fr) 330px;
+            grid-template-columns: minmax(0, 1fr) 320px;
             overflow: hidden;
             position: relative;
         }
@@ -186,14 +186,14 @@
         /* Casino Felt Table */
         .casino-table {
             flex: 1;
-            min-height: 290px;
+            min-height: 220px;
             background: radial-gradient(ellipse at center, var(--felt-in) 0%, var(--felt-mid) 58%, var(--felt-out) 100%);
             border: 2px solid var(--gold);
             border-radius: 18px;
             padding: 12px 14px;
             box-shadow: inset 0 0 45px rgba(0, 0, 0, 0.78), 0 8px 24px rgba(0, 0, 0, 0.55);
             display: grid;
-            grid-template-columns: minmax(0, 1fr) 216px minmax(0, 1fr);
+            grid-template-columns: minmax(0, 1fr) 204px minmax(0, 1fr);
             align-items: center;
             gap: 12px;
             position: relative;
@@ -238,7 +238,7 @@
         }
 
         .door-title {
-            font-size: clamp(22px, 3vw, 30px);
+            font-size: clamp(20px, 3vw, 30px);
             font-weight: 900;
             letter-spacing: 2px;
             line-height: 1;
@@ -260,7 +260,7 @@
             gap: 3px;
         }
         .door-pool-val {
-            font-size: clamp(16px, 2vw, 22px);
+            font-size: clamp(15px, 2vw, 22px);
             font-weight: 900;
             font-variant-numeric: tabular-nums;
         }
@@ -284,11 +284,12 @@
             width: 100%;
             padding: 5px 8px;
             border-radius: 10px;
-            font-size: 12px;
+            font-size: 11.5px;
             font-weight: 900;
             display: flex;
             align-items: center;
             justify-content: space-between;
+            gap: 4px;
             font-variant-numeric: tabular-nums;
         }
         .door-tai .my-bet-pill {
@@ -308,7 +309,7 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 8px;
+            gap: 6px;
             position: relative;
             z-index: 10;
         }
@@ -317,8 +318,8 @@
             background: rgba(5, 10, 8, 0.9);
             border: 1.5px solid var(--gold);
             border-radius: 999px;
-            padding: 3px 14px;
-            font-size: 11.5px;
+            padding: 3px 12px;
+            font-size: 11px;
             font-weight: 900;
             color: var(--gold-bright);
             white-space: nowrap;
@@ -336,8 +337,8 @@
         @keyframes pulseSoft { from { opacity: 0.75; } to { opacity: 1; } }
 
         .dish-wrap {
-            width: 190px;
-            height: 190px;
+            width: 176px;
+            height: 176px;
             position: relative;
             display: flex;
             align-items: center;
@@ -382,7 +383,6 @@
             pointer-events: none;
         }
 
-        /* 3 SVG Dice in Clean Triangle */
         .dice-triangle {
             display: flex;
             flex-direction: column;
@@ -396,12 +396,11 @@
             gap: 10px;
         }
         .svg-die {
-            width: 48px;
-            height: 48px;
+            width: 44px;
+            height: 44px;
             filter: drop-shadow(2px 4px 5px rgba(15, 23, 42, 0.45));
         }
 
-        /* Ornate Jade/Porcelain Draggable Bowl */
         .bowl {
             position: absolute;
             inset: -5px;
@@ -444,14 +443,14 @@
         }
         .bowl-dragon {
             position: absolute;
-            font-size: 62px;
+            font-size: 56px;
             opacity: 0.14;
             pointer-events: none;
         }
         .bowl-timer {
             position: relative;
             z-index: 2;
-            font-size: 44px;
+            font-size: 40px;
             font-weight: 900;
             color: var(--gold-bright);
             text-shadow: 0 3px 12px rgba(0, 0, 0, 0.95);
@@ -468,25 +467,25 @@
             position: relative;
             z-index: 2;
             margin-top: 6px;
-            font-size: 9.5px;
+            font-size: 9px;
             font-weight: 900;
             color: var(--gold-bright);
             background: rgba(5, 10, 8, 0.85);
             border: 1px solid var(--gold-dim);
-            padding: 2px 9px;
+            padding: 2px 8px;
             border-radius: 999px;
             text-align: center;
             pointer-events: none;
         }
 
         .stage-note {
-            min-height: 22px;
-            font-size: 11px;
+            min-height: 20px;
+            font-size: 10.5px;
             font-weight: 800;
             color: var(--gold-bright);
             background: rgba(5, 10, 8, 0.82);
             border: 1px solid var(--gold-dim);
-            padding: 2px 12px;
+            padding: 2px 10px;
             border-radius: 999px;
             text-align: center;
             white-space: nowrap;
@@ -498,12 +497,14 @@
             background: var(--bg-panel);
             border: 1px solid var(--gold-dim);
             border-radius: 14px;
-            padding: 8px 10px;
+            padding: 7px 10px;
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 8px;
             flex-wrap: wrap;
+            position: relative;
+            z-index: 15;
         }
 
         .chips-row {
@@ -513,16 +514,18 @@
             overflow-x: auto;
             scrollbar-width: none;
             padding: 2px;
+            flex: 1;
+            min-width: 0;
         }
         .chips-row::-webkit-scrollbar { display: none; }
 
         .chip-btn {
-            width: 40px;
-            height: 40px;
-            min-width: 40px;
+            width: 38px;
+            height: 38px;
+            min-width: 38px;
             border-radius: 50%;
             border: 2.5px dashed rgba(255, 255, 255, 0.85);
-            font-size: 10px;
+            font-size: 9.5px;
             font-weight: 900;
             color: #fff;
             display: flex;
@@ -533,7 +536,7 @@
             transition: transform 0.14s ease, box-shadow 0.14s ease;
         }
         .chip-btn.selected {
-            transform: translateY(-4px) scale(1.08);
+            transform: translateY(-3px) scale(1.06);
             box-shadow: 0 0 0 2.5px #fef08a, 0 6px 12px rgba(0, 0, 0, 0.8);
         }
         .c-1 { background: #64748b; }
@@ -544,22 +547,23 @@
         .c-500 { background: #7c3aed; }
         .c-1000 { background: #d97706; }
         .c-allin {
-            width: 52px;
-            min-width: 52px;
+            width: 50px;
+            min-width: 50px;
             border-radius: 12px;
             background: linear-gradient(135deg, #dc2626, #991b1b);
             border: 2px solid #fef08a;
             color: #fef08a;
-            font-size: 9.5px;
+            font-size: 9px;
         }
 
         .action-btns {
             display: flex;
             align-items: center;
             gap: 6px;
+            flex-shrink: 0;
         }
         .act-btn {
-            height: 36px;
+            height: 34px;
             padding: 0 12px;
             border-radius: 9px;
             border: 1px solid var(--border);
@@ -577,7 +581,7 @@
         /* ================= LIVE BEAD ROAD STRIP ================= */
         .road-bar {
             flex-shrink: 0;
-            height: 38px;
+            height: 36px;
             background: var(--bg-panel);
             border: 1px solid var(--border);
             border-radius: 12px;
@@ -585,6 +589,7 @@
             display: flex;
             align-items: center;
             gap: 10px;
+            margin-bottom: calc(18px + env(safe-area-inset-bottom));
         }
         .road-stats {
             display: flex;
@@ -607,14 +612,14 @@
         }
         .bead-scroll::-webkit-scrollbar { display: none; }
         .bead {
-            width: 24px;
-            height: 24px;
-            min-width: 24px;
+            width: 22px;
+            height: 22px;
+            min-width: 22px;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 10px;
+            font-size: 9.5px;
             font-weight: 900;
         }
         .bead.tai {
@@ -641,7 +646,7 @@
 
         .chat-header {
             flex-shrink: 0;
-            padding: 10px 12px;
+            padding: 9px 12px;
             background: #070e0b;
             border-bottom: 1px solid var(--border);
             display: flex;
@@ -650,12 +655,12 @@
             gap: 8px;
         }
         .chat-title {
-            font-size: 12.5px;
+            font-size: 12px;
             font-weight: 900;
             color: var(--gold-bright);
         }
         .online-pill {
-            font-size: 10.5px;
+            font-size: 10px;
             font-weight: 800;
             color: #4ade80;
             background: rgba(16, 185, 129, 0.14);
@@ -677,10 +682,10 @@
             flex: 1;
             min-height: 0;
             overflow-y: auto;
-            padding: 10px;
+            padding: 8px 10px;
             display: flex;
             flex-direction: column;
-            gap: 8px;
+            gap: 6px;
             user-select: text;
             -webkit-user-select: text;
         }
@@ -691,23 +696,14 @@
             background: var(--bg-card);
             border: 1px solid var(--border);
             border-radius: 10px;
-            padding: 7px 10px;
+            padding: 6px 9px;
             font-size: 12px;
-            line-height: 1.4;
+            line-height: 1.35;
             word-break: break-word;
         }
         .chat-msg.mine {
             background: rgba(16, 185, 129, 0.12);
             border-color: rgba(16, 185, 129, 0.35);
-        }
-        .chat-msg.sys {
-            background: rgba(245, 197, 66, 0.08);
-            border-color: rgba(245, 197, 66, 0.25);
-            color: var(--gold-bright);
-            font-size: 11px;
-            font-weight: 700;
-            text-align: center;
-            padding: 5px 8px;
         }
         .chat-meta {
             display: flex;
@@ -716,12 +712,12 @@
             gap: 6px;
             margin-bottom: 2px;
         }
-        .chat-user { font-weight: 900; font-size: 11.5px; color: var(--gold-bright); }
+        .chat-user { font-weight: 900; font-size: 11px; color: var(--gold-bright); }
         .chat-time { font-size: 9.5px; color: var(--muted); }
 
         .chat-footer {
             flex-shrink: 0;
-            padding: 8px 10px;
+            padding: 7px 10px calc(24px + env(safe-area-inset-bottom)) 10px;
             background: #070e0b;
             border-top: 1px solid var(--border);
             display: flex;
@@ -735,17 +731,18 @@
         }
         .emoji-btn {
             flex: 1;
-            height: 28px;
+            height: 26px;
             border-radius: 7px;
             border: 1px solid var(--border);
             background: var(--bg-card);
-            font-size: 14px;
+            font-size: 13px;
             cursor: pointer;
         }
         .emoji-btn:active { transform: scale(0.92); }
         .chat-input-row {
             display: flex;
             gap: 6px;
+            padding-right: 4px;
         }
         .chat-input {
             flex: 1;
@@ -768,6 +765,7 @@
             padding: 0 14px;
             border-radius: 9px;
             cursor: pointer;
+            flex-shrink: 0;
         }
 
         /* ================= MODALS ================= */
@@ -846,11 +844,7 @@
             background: linear-gradient(135deg, #f5c542, #d97706);
             color: #050a08;
         }
-        .field {
-            display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
+        .field { display: flex; flex-direction: column; gap: 5px; }
         .field label { font-size: 11.5px; font-weight: 700; color: #cbd5e1; }
         .field input {
             background: var(--bg-card);
@@ -862,12 +856,7 @@
             outline: none;
         }
         .field input:focus { border-color: var(--gold); }
-        .auth-err {
-            color: #fca5a5;
-            font-size: 11.5px;
-            font-weight: 700;
-            min-height: 16px;
-        }
+        .auth-err { color: #fca5a5; font-size: 11.5px; font-weight: 700; min-height: 16px; }
         .auth-submit {
             border: none;
             background: linear-gradient(135deg, #10b981, #059669);
@@ -913,10 +902,7 @@
             border-radius: 99px;
             overflow: hidden;
         }
-        .badge-prog-fill {
-            height: 100%;
-            background: linear-gradient(90deg, #f5c542, #10b981);
-        }
+        .badge-prog-fill { height: 100%; background: linear-gradient(90deg, #f5c542, #10b981); }
         .equip-btn {
             margin-top: 4px;
             width: 100%;
@@ -929,11 +915,7 @@
             font-weight: 800;
             cursor: pointer;
         }
-        .equip-btn.equipped {
-            background: #10b981;
-            color: #050a08;
-            border-color: #34d399;
-        }
+        .equip-btn.equipped { background: #10b981; color: #050a08; border-color: #34d399; }
 
         /* Soi Cầu & Leaderboard Tables */
         .big-road-scroll {
@@ -974,16 +956,8 @@
         .br-dot.tai { background: #05080d; color: #fef08a; border: 1.5px solid #fef08a; }
         .br-dot.xiu { background: #ffffff; color: #0f172a; border: 1.5px solid #475569; }
 
-        .data-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 11.5px;
-        }
-        .data-table th, .data-table td {
-            padding: 7px 6px;
-            border-bottom: 1px solid var(--border);
-            text-align: center;
-        }
+        .data-table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+        .data-table th, .data-table td { padding: 7px 6px; border-bottom: 1px solid var(--border); text-align: center; }
         .data-table th { color: var(--muted); font-size: 10.5px; background: #070e0b; }
         .rank-1 { color: #fef08a; font-weight: 900; }
         .rank-2 { color: #e2e8f0; font-weight: 900; }
@@ -1011,10 +985,7 @@
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.75);
         }
         .toast.show { opacity: 1; }
-        .toast.rescue {
-            background: linear-gradient(135deg, #059669, #047857);
-            color: #fff;
-        }
+        .toast.rescue { background: linear-gradient(135deg, #059669, #047857); color: #fff; }
 
         .ach-banner {
             position: fixed;
@@ -1033,8 +1004,45 @@
         }
         .ach-banner.show { transform: translate(-50%, 0); }
 
-        /* ================= MOBILE RESPONSIVE ================= */
-        @media (max-width: 860px) {
+        /* ================= LANDSCAPE MOBILE (DEFAULT COMPACT 2-COL) ================= */
+        @media (max-height: 500px) and (orientation: landscape) {
+            .brand-logo { display: none; }
+            .top-bar { height: 38px; padding: 0 8px; gap: 4px; }
+            .user-pill { padding: 2px 8px; font-size: 11px; }
+            .nav-btn { height: 26px; padding: 0 7px; font-size: 10.5px; }
+            .workspace { grid-template-columns: minmax(0, 1fr) 248px; }
+            .game-col { padding: 6px 8px; gap: 5px; }
+            .casino-table {
+                min-height: 0;
+                padding: 7px 8px;
+                gap: 7px;
+                grid-template-columns: minmax(0, 1fr) 142px minmax(0, 1fr);
+            }
+            .door { max-height: 100%; padding: 6px 6px; border-radius: 12px; }
+            .door-title { font-size: 18px; letter-spacing: 1px; }
+            .door-sub { font-size: 9.5px; }
+            .door-pool-val { font-size: 14px; }
+            .door-players { font-size: 9.5px; padding: 1px 7px; }
+            .my-bet-pill { padding: 3px 6px; font-size: 10px; }
+            .dish-wrap { width: 118px; height: 118px; }
+            .svg-die { width: 30px; height: 30px; }
+            .bowl-timer { font-size: 28px; }
+            .bowl-hint { font-size: 8px; padding: 1px 6px; }
+            .stage-note { font-size: 9.5px; padding: 1px 8px; }
+            .controls-panel { padding: 4px 8px; gap: 6px; flex-wrap: nowrap; }
+            .chip-btn { width: 30px; height: 30px; min-width: 30px; font-size: 8.5px; }
+            .c-allin { width: 42px; min-width: 42px; font-size: 8px; }
+            .act-btn { height: 28px; padding: 0 9px; font-size: 10.5px; }
+            .road-bar { height: 30px; margin-bottom: 0; padding: 0 8px; }
+            .bead { width: 20px; height: 20px; min-width: 20px; font-size: 9px; }
+            .chat-footer { padding: 5px 8px 18px 8px; gap: 4px; }
+            .emoji-btn { height: 22px; font-size: 12px; }
+            .chat-input { padding: 5px 8px; font-size: 11px; }
+            .chat-send { padding: 0 10px; font-size: 11px; }
+        }
+
+        /* ================= PORTRAIT MOBILE ================= */
+        @media (max-width: 860px) and (orientation: portrait) {
             .workspace { grid-template-columns: 1fr; }
             .game-col { border-right: none; padding: 8px; }
             .casino-table {
@@ -1043,10 +1051,7 @@
                 gap: 8px;
                 padding: 10px;
             }
-            .center-stage {
-                grid-column: 1 / -1;
-                grid-row: 1;
-            }
+            .center-stage { grid-column: 1 / -1; grid-row: 1; }
             .door { max-height: 150px; padding: 8px; }
             .dish-wrap { width: 162px; height: 162px; }
             .svg-die { width: 40px; height: 40px; }
@@ -1075,7 +1080,7 @@
     <div class="app-shell">
         <!-- Offline Demo Banner -->
         <div id="demo-banner" class="demo-banner">
-            ⚠️ Không thể kết nối Firebase — Đang chạy chế độ Demo Offline
+            ⚠️ Chế độ Demo Offline (Dán Firebase Config của bạn vào đầu thẻ &lt;script&gt; để chơi Online nhiều người trên Netlify)
         </div>
 
         <!-- TOP HEADER -->
@@ -1117,7 +1122,7 @@
                             <div class="door-players">👥 <span id="cnt-tai-p">0</span> người</div>
                         </div>
                         <div class="my-bet-pill">
-                            <span>Cược của bạn:</span>
+                            <span>Cược:</span>
                             <span id="my-tai">0</span>
                         </div>
                     </div>
@@ -1154,7 +1159,7 @@
                             <div class="door-players">👥 <span id="cnt-xiu-p">0</span> người</div>
                         </div>
                         <div class="my-bet-pill">
-                            <span>Cược của bạn:</span>
+                            <span>Cược:</span>
                             <span id="my-xiu">0</span>
                         </div>
                     </div>
@@ -1217,7 +1222,7 @@
         </div>
     </div>
 
-    <!-- AUTH MODAL (LOGIN / REGISTER) -->
+    <!-- AUTH MODAL -->
     <div id="modal-auth" class="modal-bg">
         <div class="modal-box auth">
             <div class="modal-head">
@@ -1318,11 +1323,8 @@
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
         import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-        import { getFirestore, doc, getDoc, setDoc, updateDoc, addDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+        import { getFirestore, doc, getDoc, setDoc, addDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-        /* =====================================================================
-           CẤU HÌNH FIREBASE DỰ ÁN: tai-xiu-pvd (ĐÃ GẮN SẴN CHO NETLIFY)
-           ===================================================================== */
         const CUSTOM_FIREBASE_CONFIG = {
             apiKey: "AIzaSyDF1EnE3SMkvKn4yDFO5jCI6zmRRHRHL2A",
             authDomain: "tai-xiu-pvd.firebaseapp.com",
@@ -1333,7 +1335,6 @@
             measurementId: "G-2CGBX4E2DJ"
         };
 
-        /* ================= ACHIEVEMENT BADGES ================= */
         const BADGES = [
             { id: 'b5k',   milestone: 5000,    icon: '🥉', name: 'Tân Binh Khởi Nghiệp' },
             { id: 'b10k',  milestone: 10000,   icon: '🥈', name: 'Tay Chơi Khét Tiếng' },
@@ -1345,7 +1346,6 @@
             { id: 'b5m',   milestone: 5000000, icon: '⚡', name: 'Thần Tài Tái Thế' }
         ];
 
-        /* ================= WEB AUDIO API SOUND ENGINE ================= */
         const SFX = {
             ctx: null,
             enabled: true,
@@ -1413,19 +1413,14 @@
                 this.tone('triangle', 783.99, 0, 0.28, 0.14, 0.16);
             },
             lose() { this.tone('sawtooth', 260, 145, 0.24, 0.06, 0); },
-            refill() {
-                [659.25, 783.99, 1046.5, 1318.5].forEach((n, i) => this.tone('sine', n, 0, 0.16, 0.13, i * 0.08));
-            },
-            fanfare() {
-                [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((n, i) => this.tone('triangle', n, 0, 0.24, 0.14, i * 0.09));
-            }
+            refill() { [659.25, 783.99, 1046.5, 1318.5].forEach((n, i) => this.tone('sine', n, 0, 0.16, 0.13, i * 0.08)); },
+            fanfare() { [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((n, i) => this.tone('triangle', n, 0, 0.24, 0.14, i * 0.09)); }
         };
 
         ['pointerdown', 'click', 'touchstart'].forEach(ev => {
             window.addEventListener(ev, () => SFX.unlock(), { once: true, passive: true });
         });
 
-        /* ================= INLINE SVG DICE (1 & 4 RED) ================= */
         const PIP_COORDS = {
             1: [[50, 50]],
             2: [[28, 28], [72, 72]],
@@ -1440,12 +1435,7 @@
             const r = val === 1 ? 13 : 9;
             const fill = isRed ? '#dc2626' : '#0f172a';
             const pips = PIP_COORDS[val].map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"/>`).join('');
-            return `
-                <svg class="svg-die" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="4" y="4" width="92" height="92" rx="18" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
-                    ${pips}
-                </svg>
-            `;
+            return `<svg class="svg-die" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="4" width="92" height="92" rx="18" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>${pips}</svg>`;
         }
 
         function renderDice(dice) {
@@ -1455,42 +1445,20 @@
             `;
         }
 
-        /* ================= DETERMINISTIC SYNCED DICE GENERATOR ================= */
-        const CYCLE_MS = 46500; // 1.5s shake + 30s bet + 15s peek
-        const SHAKE_MS = 1500;
-        const BET_MS   = 30000;
-
+        const CYCLE_MS = 46500, SHAKE_MS = 1500, BET_MS = 30000;
         function seededDice(roundId) {
             let x = (roundId * 2654435761) >>> 0;
-            const next = () => {
-                x ^= x << 13; x >>>= 0;
-                x ^= x >>> 17; x >>>= 0;
-                x ^= x << 5; x >>>= 0;
-                return (x % 6) + 1;
-            };
+            const next = () => { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x >>>= 0; x ^= x << 5; x >>>= 0; return (x % 6) + 1; };
             return [next(), next(), next()];
         }
 
         function getGlobalRoundState() {
-            const now = Date.now();
-            const roundId = Math.floor(now / CYCLE_MS);
-            const elapsed = now % CYCLE_MS;
-            let phase = 'PEEKING';
-            let leftSec = 0;
-            if (elapsed < SHAKE_MS) {
-                phase = 'SHAKING';
-                leftSec = Math.ceil((SHAKE_MS - elapsed) / 1000);
-            } else if (elapsed < SHAKE_MS + BET_MS) {
-                phase = 'BETTING';
-                leftSec = Math.ceil((SHAKE_MS + BET_MS - elapsed) / 1000);
-            } else {
-                phase = 'PEEKING';
-                leftSec = Math.ceil((CYCLE_MS - elapsed) / 1000);
-            }
-            return { roundId, phase, leftSec, elapsed };
+            const now = Date.now(), roundId = Math.floor(now / CYCLE_MS), elapsed = now % CYCLE_MS;
+            if (elapsed < SHAKE_MS) return { roundId, phase: 'SHAKING', leftSec: Math.ceil((SHAKE_MS - elapsed) / 1000) };
+            if (elapsed < SHAKE_MS + BET_MS) return { roundId, phase: 'BETTING', leftSec: Math.ceil((SHAKE_MS + BET_MS - elapsed) / 1000) };
+            return { roundId, phase: 'PEEKING', leftSec: Math.ceil((CYCLE_MS - elapsed) / 1000) };
         }
 
-        /* ================= SHA-256 HASHING ================= */
         async function hashPassword(str) {
             try {
                 if (window.crypto && window.crypto.subtle) {
@@ -1498,83 +1466,48 @@
                     return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
                 }
             } catch (e) {}
-            // Fallback hash for non-HTTPS local testing
             let h = 2166136261;
-            for (let i = 0; i < str.length; i++) {
-                h ^= str.charCodeAt(i);
-                h = Math.imul(h, 16777619);
-            }
+            for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
             return 'fb_' + (h >>> 0).toString(16);
         }
 
-        /* ================= STORAGE & FIREBASE LAYER ================= */
-        const appId = 'taixiu-online-30s';
-        let db = null;
-        let fbUser = null;
-        let isOnline = false;
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'taixiu-online-30s';
+        let db = null, fbUser = null, isOnline = false;
 
         const state = {
-            authTab: 'login',
-            user: null, // { username, passwordHash, balance, peakBalance, badges: {}, equippedBadge, lastSeen }
-            selectedChip: 1,
-            currentRoundId: 0,
-            currentPhase: '',
-            lastTickSec: -1,
-
-            // Active bets for current round
-            myBet: { roundId: 0, tai: 0, xiu: 0 },
-            // Unsettled round waiting for manual bowl drag (NEVER auto-opened!)
-            pendingUnsettled: null, // { roundId, tai, xiu, dice }
-
-            bowlOffset: { x: 0, y: 0 },
-            bowlRevealedForRound: 0,
-
-            allUsers: {},
-            roundsMap: {},
-            chatMessages: [],
-            unreadChat: 0,
-            mobileChatOpen: false,
-            lbTab: 'bal'
+            authTab: 'login', user: null, selectedChip: 1, currentRoundId: 0, currentPhase: '', lastTickSec: -1,
+            myBet: { roundId: 0, tai: 0, xiu: 0 }, pendingUnsettled: null,
+            bowlOffset: { x: 0, y: 0 }, bowlRevealedForRound: 0,
+            allUsers: {}, roundsMap: {}, chatMessages: [], unreadChat: 0, mobileChatOpen: false, lbTab: 'bal'
         };
 
-        function colPath(name) {
-            return collection(db, 'artifacts', appId, 'public', 'data', name);
-        }
-        function docPath(name, id) {
-            return doc(db, 'artifacts', appId, 'public', 'data', name, String(id));
-        }
+        const colPath = (name) => collection(db, 'artifacts', appId, 'public', 'data', name);
+        const docPath = (name, id) => doc(db, 'artifacts', appId, 'public', 'data', name, String(id));
 
-        // Offline localStorage helpers (only used if Firebase fails)
-        const LS_USERS = 'tx30_demo_users';
-        const LS_CHAT  = 'tx30_demo_chat';
-        const LS_SESS  = 'tx30_session_user';
-        function lsGet(k, def) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
-        function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+        const LS_USERS = 'tx30_demo_users', LS_CHAT = 'tx30_demo_chat', LS_SESS = 'tx30_session_user';
+        const lsGet = (k, def) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } };
+        const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 
         async function initFirebase() {
             let cfg = null;
-            if (CUSTOM_FIREBASE_CONFIG.apiKey && CUSTOM_FIREBASE_CONFIG.projectId) {
-                cfg = CUSTOM_FIREBASE_CONFIG;
-            } else if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+            if (typeof __firebase_config !== 'undefined' && __firebase_config) {
                 try { cfg = JSON.parse(__firebase_config); } catch (e) {}
+            } else if (CUSTOM_FIREBASE_CONFIG.apiKey && CUSTOM_FIREBASE_CONFIG.projectId) {
+                cfg = CUSTOM_FIREBASE_CONFIG;
             }
-
-            if (!cfg) {
-                enableOfflineDemo();
-                return;
-            }
-
+            if (!cfg) { enableOfflineDemo(); return; }
             try {
                 const app = initializeApp(cfg);
                 const auth = getAuth(app);
                 db = getFirestore(app);
-
-                const cred = await signInAnonymously(auth);
-                fbUser = cred.user;
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    fbUser = (await signInWithCustomToken(auth, __initial_auth_token)).user;
+                } else {
+                    fbUser = (await signInAnonymously(auth)).user;
+                }
                 isOnline = true;
                 subscribeFirestore();
             } catch (err) {
-                console.warn('Firebase fallback to offline demo:', err);
                 enableOfflineDemo();
             }
         }
@@ -1589,40 +1522,34 @@
 
         function subscribeFirestore() {
             if (!isOnline || !fbUser) return;
-
             onSnapshot(colPath('users'), (snap) => {
                 const map = {};
                 snap.forEach(d => { map[d.id] = d.data(); });
                 state.allUsers = map;
-                if (state.user && map[state.user.username]) {
-                    updateHeader();
-                }
+                if (state.user && map[state.user.username]) updateHeader();
                 updateOnlineCount();
                 if (!document.getElementById('modal-lb').classList.contains('hidden')) renderLeaderboard();
-            }, (err) => console.warn('users snap err', err));
-
+            });
             onSnapshot(colPath('rounds'), (snap) => {
                 const map = {};
                 snap.forEach(d => { map[d.id] = d.data(); });
                 state.roundsMap = map;
                 updateDoorPools();
-            }, (err) => console.warn('rounds snap err', err));
-
+            });
             onSnapshot(colPath('chat'), (snap) => {
                 const list = [];
                 snap.forEach(d => list.push({ id: d.id, ...d.data() }));
                 list.sort((a, b) => (a.ts || 0) - (b.ts || 0));
                 const prevLen = state.chatMessages.length;
                 state.chatMessages = list.slice(-80);
-                if (state.chatMessages.length > prevLen && !state.mobileChatOpen && window.innerWidth <= 860) {
+                if (state.chatMessages.length > prevLen && !state.mobileChatOpen && window.innerWidth <= 860 && window.innerHeight > window.innerWidth) {
                     state.unreadChat += (state.chatMessages.length - prevLen);
                     updateUnreadBadge();
                 }
                 renderChat();
-            }, (err) => console.warn('chat snap err', err));
+            });
         }
 
-        /* ================= AUTHENTICATION ================= */
         window.switchAuthTab = function(tab) {
             state.authTab = tab;
             document.getElementById('tab-login').classList.toggle('active', tab === 'login');
@@ -1638,50 +1565,21 @@
             const pass2 = document.getElementById('auth-pass2').value;
             const errEl = document.getElementById('auth-err');
             errEl.textContent = '';
-
-            if (rawName.length < 3 || rawName.length > 20 || !/^[a-zA-Z0-9_]+$/.test(rawName)) {
-                errEl.textContent = 'Tên tài khoản 3–20 ký tự (chữ, số, dấu _).';
-                return;
-            }
-            if (pass.length < 4) {
-                errEl.textContent = 'Mật khẩu tối thiểu 4 ký tự.';
-                return;
-            }
-
+            if (rawName.length < 3 || rawName.length > 20 || !/^[a-zA-Z0-9_]+$/.test(rawName)) { errEl.textContent = 'Tên tài khoản 3–20 ký tự (chữ, số, dấu _).'; return; }
+            if (pass.length < 4) { errEl.textContent = 'Mật khẩu tối thiểu 4 ký tự.'; return; }
             const passHash = await hashPassword(pass);
 
             if (state.authTab === 'register') {
-                if (pass !== pass2) {
-                    errEl.textContent = 'Xác nhận mật khẩu không khớp!';
-                    return;
-                }
-                const existing = await fetchUser(rawName);
-                if (existing) {
-                    errEl.textContent = 'Tên tài khoản đã tồn tại!';
-                    return;
-                }
-                const newUser = {
-                    username: rawName,
-                    passwordHash: passHash,
-                    balance: 200,
-                    peakBalance: 200,
-                    badges: {},
-                    equippedBadge: '',
-                    lastSeen: Date.now()
-                };
+                if (pass !== pass2) { errEl.textContent = 'Xác nhận mật khẩu không khớp!'; return; }
+                if (await fetchUser(rawName)) { errEl.textContent = 'Tên tài khoản đã tồn tại!'; return; }
+                const newUser = { username: rawName, passwordHash: passHash, balance: 200, peakBalance: 200, badges: {}, equippedBadge: '', lastSeen: Date.now() };
                 await saveUser(newUser);
                 loginSuccess(newUser);
                 showToast('🎉 Đăng ký thành công! Nhận ngay 200 vốn khởi điểm.');
             } else {
                 const existing = await fetchUser(rawName);
-                if (!existing) {
-                    errEl.textContent = 'Tài khoản không tồn tại!';
-                    return;
-                }
-                if (existing.passwordHash !== passHash) {
-                    errEl.textContent = 'Sai mật khẩu!';
-                    return;
-                }
+                if (!existing) { errEl.textContent = 'Tài khoản không tồn tại!'; return; }
+                if (existing.passwordHash !== passHash) { errEl.textContent = 'Sai mật khẩu!'; return; }
                 existing.lastSeen = Date.now();
                 await saveUser(existing);
                 loginSuccess(existing);
@@ -1690,24 +1588,14 @@
         };
 
         async function fetchUser(username) {
-            if (isOnline && fbUser) {
-                const snap = await getDoc(docPath('users', username));
-                return snap.exists() ? snap.data() : null;
-            }
-            const users = lsGet(LS_USERS, {});
-            return users[username] || null;
+            if (isOnline && fbUser) { const snap = await getDoc(docPath('users', username)); return snap.exists() ? snap.data() : null; }
+            return lsGet(LS_USERS, {})[username] || null;
         }
 
         async function saveUser(userObj) {
             userObj.lastSeen = Date.now();
-            if (isOnline && fbUser) {
-                await setDoc(docPath('users', userObj.username), userObj, { merge: true });
-            } else {
-                const users = lsGet(LS_USERS, {});
-                users[userObj.username] = userObj;
-                lsSet(LS_USERS, users);
-                state.allUsers = users;
-            }
+            if (isOnline && fbUser) { await setDoc(docPath('users', userObj.username), userObj, { merge: true }); }
+            else { const users = lsGet(LS_USERS, {}); users[userObj.username] = userObj; lsSet(LS_USERS, users); state.allUsers = users; }
         }
 
         function loginSuccess(userObj) {
@@ -1726,26 +1614,16 @@
             document.getElementById('auth-pass2').value = '';
         };
 
-        /* ================= GAME LOOP (30S GLOBAL SYNC) ================= */
         function tickGameLoop() {
             const g = getGlobalRoundState();
             const isNewRound = g.roundId !== state.currentRoundId;
-
             if (isNewRound) {
-                // If user bet on previous round and STILL hasn't dragged the bowl open, keep it pending!
                 if (state.myBet.roundId === state.currentRoundId && (state.myBet.tai > 0 || state.myBet.xiu > 0) && state.bowlRevealedForRound !== state.currentRoundId) {
-                    state.pendingUnsettled = {
-                        roundId: state.currentRoundId,
-                        tai: state.myBet.tai,
-                        xiu: state.myBet.xiu,
-                        dice: seededDice(state.currentRoundId)
-                    };
+                    state.pendingUnsettled = { roundId: state.currentRoundId, tai: state.myBet.tai, xiu: state.myBet.xiu, dice: seededDice(state.currentRoundId) };
                 }
-
                 state.currentRoundId = g.roundId;
                 state.myBet = { roundId: g.roundId, tai: 0, xiu: 0 };
                 state.currentPhase = '';
-
                 if (!state.pendingUnsettled) {
                     resetBowlPosition();
                     document.getElementById('door-tai').classList.remove('win-glow');
@@ -1754,91 +1632,54 @@
                 }
             }
 
-            // If there is an unsettled bowl from a previous round, freeze bowl UI until user manually drags it open!
             if (state.pendingUnsettled) {
                 const pu = state.pendingUnsettled;
                 renderDice(pu.dice);
                 const bowl = document.getElementById('bowl');
-                bowl.classList.add('peeking');
-                bowl.classList.remove('revealed');
+                bowl.classList.add('peeking'); bowl.classList.remove('revealed');
                 document.getElementById('bowl-timer').textContent = '';
                 document.getElementById('bowl-hint').textContent = `NẶN PHIÊN #${pu.roundId % 10000}`;
                 const rp = document.getElementById('round-pill');
                 rp.className = 'round-pill pending-alert';
-                rp.textContent = `⚠️ Chưa mở phiên #${pu.roundId % 10000}`;
-                document.getElementById('stage-note').textContent = `Kéo hết bát phiên #${pu.roundId % 10000} để nhận/trừ tiền trước khi chơi tiếp!`;
+                rp.textContent = `⚠️ Chưa mở #${pu.roundId % 10000}`;
+                document.getElementById('stage-note').textContent = `Kéo hết bát #${pu.roundId % 10000} để chốt tiền`;
                 document.getElementById('btn-cancel-bet').disabled = true;
                 updateMyBetDisplay();
                 return;
             }
 
-            // Normal synced phases
             const phaseChanged = g.phase !== state.currentPhase;
             state.currentPhase = g.phase;
-
-            const dishWrap = document.getElementById('dish-wrap');
-            const bowl = document.getElementById('bowl');
-            const timerEl = document.getElementById('bowl-timer');
-            const hintEl = document.getElementById('bowl-hint');
-            const rp = document.getElementById('round-pill');
-            const note = document.getElementById('stage-note');
+            const dishWrap = document.getElementById('dish-wrap'), bowl = document.getElementById('bowl');
+            const timerEl = document.getElementById('bowl-timer'), hintEl = document.getElementById('bowl-hint');
+            const rp = document.getElementById('round-pill'), note = document.getElementById('stage-note');
 
             if (g.phase === 'SHAKING') {
-                if (phaseChanged) {
-                    dishWrap.classList.add('shaking');
-                    bowl.className = 'bowl';
-                    resetBowlPosition();
-                    SFX.shake();
-                }
-                rp.className = 'round-pill';
-                rp.textContent = `Phiên #${g.roundId % 10000} • XÓC BÁT`;
-                timerEl.textContent = '';
-                timerEl.classList.remove('urgent');
-                hintEl.textContent = 'ĐANG XÓC XÚC XẮC...';
-                note.textContent = 'Chuẩn bị đặt cược...';
+                if (phaseChanged) { dishWrap.classList.add('shaking'); bowl.className = 'bowl'; resetBowlPosition(); SFX.shake(); }
+                rp.className = 'round-pill'; rp.textContent = `#${g.roundId % 10000} • XÓC`;
+                timerEl.textContent = ''; timerEl.classList.remove('urgent');
+                hintEl.textContent = 'ĐANG XÓC...'; note.textContent = 'Chuẩn bị đặt cược...';
                 document.getElementById('btn-cancel-bet').disabled = true;
             } else if (g.phase === 'BETTING') {
-                if (phaseChanged) {
-                    dishWrap.classList.remove('shaking');
-                    bowl.className = 'bowl';
-                    resetBowlPosition();
-                }
-                rp.className = 'round-pill';
-                rp.textContent = `Phiên #${g.roundId % 10000} • ${g.leftSec}s`;
-                timerEl.textContent = g.leftSec;
-                timerEl.classList.toggle('urgent', g.leftSec <= 5);
-                if (g.leftSec <= 5 && g.leftSec !== state.lastTickSec) {
-                    state.lastTickSec = g.leftSec;
-                    SFX.tick();
-                }
-                hintEl.textContent = 'ĐẶT CƯỢC';
-                note.textContent = 'Chọn chip và chạm TÀI hoặc XỈU';
+                if (phaseChanged) { dishWrap.classList.remove('shaking'); bowl.className = 'bowl'; resetBowlPosition(); }
+                rp.className = 'round-pill'; rp.textContent = `#${g.roundId % 10000} • ${g.leftSec}s`;
+                timerEl.textContent = g.leftSec; timerEl.classList.toggle('urgent', g.leftSec <= 5);
+                if (g.leftSec <= 5 && g.leftSec !== state.lastTickSec) { state.lastTickSec = g.leftSec; SFX.tick(); }
+                hintEl.textContent = 'ĐẶT CƯỢC'; note.textContent = 'Chạm TÀI hoặc XỈU';
                 document.getElementById('btn-cancel-bet').disabled = (state.myBet.tai + state.myBet.xiu) === 0;
-            } else if (g.phase === 'PEEKING') {
-                if (phaseChanged) {
-                    dishWrap.classList.remove('shaking');
-                    renderDice(seededDice(g.roundId));
-                    if (state.bowlRevealedForRound !== g.roundId) {
-                        bowl.classList.add('peeking');
-                    }
-                }
+            } else {
+                if (phaseChanged) { dishWrap.classList.remove('shaking'); renderDice(seededDice(g.roundId)); if (state.bowlRevealedForRound !== g.roundId) bowl.classList.add('peeking'); }
                 document.getElementById('btn-cancel-bet').disabled = true;
                 if (state.bowlRevealedForRound === g.roundId) {
-                    const dice = seededDice(g.roundId);
-                    const sum = dice[0] + dice[1] + dice[2];
-                    rp.className = 'round-pill';
-                    rp.textContent = `Phiên #${g.roundId % 10000} • Chờ tay mới (${g.leftSec}s)`;
-                    note.textContent = `Kết quả: ${dice.join('-')} = ${sum} • ${sum >= 11 ? 'TÀI' : 'XỈU'}`;
+                    const dice = seededDice(g.roundId), sum = dice[0] + dice[1] + dice[2];
+                    rp.className = 'round-pill'; rp.textContent = `#${g.roundId % 10000} • ${g.leftSec}s`;
+                    note.textContent = `${dice.join('-')} = ${sum} • ${sum >= 11 ? 'TÀI' : 'XỈU'}`;
                 } else {
-                    rp.className = 'round-pill peeking';
-                    rp.textContent = `Phiên #${g.roundId % 10000} • NẶN BÁT (${g.leftSec}s)`;
-                    timerEl.textContent = '';
-                    timerEl.classList.remove('urgent');
-                    hintEl.textContent = 'KÉO HẾT BÁT ĐỂ MỞ';
-                    note.textContent = 'Tự kéo bát ra ngoài (không kéo hộ)';
+                    rp.className = 'round-pill peeking'; rp.textContent = `#${g.roundId % 10000} • NẶN (${g.leftSec}s)`;
+                    timerEl.textContent = ''; timerEl.classList.remove('urgent');
+                    hintEl.textContent = 'KÉO HẾT BÁT'; note.textContent = 'Tự kéo bát ra ngoài';
                 }
             }
-
             updateMyBetDisplay();
             updateDoorPools();
         }
@@ -1850,129 +1691,62 @@
             bowl.classList.remove('revealed', 'dragging', 'peeking');
         }
 
-        /* ================= 100% MANUAL BOWL DRAG (ZERO AUTO-PULL) ================= */
         (function initManualBowlDrag() {
-            const bowl = document.getElementById('bowl');
-            const dishWrap = document.getElementById('dish-wrap');
-            let dragging = false;
-            let startX = 0, startY = 0;
-            let origX = 0, origY = 0;
-
+            const bowl = document.getElementById('bowl'), dishWrap = document.getElementById('dish-wrap');
+            let dragging = false, startX = 0, startY = 0, origX = 0, origY = 0;
             bowl.addEventListener('pointerdown', (e) => {
                 const canPeek = state.pendingUnsettled !== null || (state.currentPhase === 'PEEKING' && state.bowlRevealedForRound !== state.currentRoundId);
                 if (!canPeek) return;
-                SFX.unlock();
-                dragging = true;
-                startX = e.clientX;
-                startY = e.clientY;
-                origX = state.bowlOffset.x;
-                origY = state.bowlOffset.y;
-                bowl.classList.add('dragging');
-                bowl.setPointerCapture(e.pointerId);
+                SFX.unlock(); dragging = true; startX = e.clientX; startY = e.clientY; origX = state.bowlOffset.x; origY = state.bowlOffset.y;
+                bowl.classList.add('dragging'); bowl.setPointerCapture(e.pointerId);
             });
-
             bowl.addEventListener('pointermove', (e) => {
                 if (!dragging) return;
-                const dx = origX + (e.clientX - startX);
-                const dy = origY + (e.clientY - startY);
-                state.bowlOffset.x = dx;
-                state.bowlOffset.y = dy;
+                const dx = origX + (e.clientX - startX), dy = origY + (e.clientY - startY);
+                state.bowlOffset = { x: dx, y: dy };
                 bowl.style.transform = `translate(${dx}px, ${dy}px)`;
-
-                const plateRadius = (dishWrap.offsetWidth || 190) / 2;
-                const threshold = plateRadius * 1.55;
-                const dist = Math.hypot(dx, dy);
-
-                if (dist >= threshold) {
-                    dragging = false;
-                    bowl.classList.remove('dragging', 'peeking');
-                    bowl.classList.add('revealed');
-                    onBowlFullyOpened();
+                if (Math.hypot(dx, dy) >= ((dishWrap.offsetWidth || 176) / 2) * 1.55) {
+                    dragging = false; bowl.classList.remove('dragging', 'peeking'); bowl.classList.add('revealed'); onBowlFullyOpened();
                 }
             });
-
-            function endDrag() {
-                if (!dragging) return;
-                dragging = false;
-                bowl.classList.remove('dragging');
-                // Strictly stays where released — NO snap back, NO auto-open!
-            }
-            bowl.addEventListener('pointerup', endDrag);
-            bowl.addEventListener('pointercancel', endDrag);
+            const endDrag = () => { if (!dragging) return; dragging = false; bowl.classList.remove('dragging'); };
+            bowl.addEventListener('pointerup', endDrag); bowl.addEventListener('pointercancel', endDrag);
         })();
 
         async function onBowlFullyOpened() {
             let roundId, taiBet, xiuBet, dice;
             if (state.pendingUnsettled) {
-                roundId = state.pendingUnsettled.roundId;
-                taiBet = state.pendingUnsettled.tai;
-                xiuBet = state.pendingUnsettled.xiu;
-                dice = state.pendingUnsettled.dice;
+                ({ roundId, tai: taiBet, xiu: xiuBet, dice } = state.pendingUnsettled);
                 state.pendingUnsettled = null;
             } else {
-                roundId = state.currentRoundId;
-                taiBet = state.myBet.tai;
-                xiuBet = state.myBet.xiu;
-                dice = seededDice(roundId);
-                state.bowlRevealedForRound = roundId;
+                roundId = state.currentRoundId; taiBet = state.myBet.tai; xiuBet = state.myBet.xiu;
+                dice = seededDice(roundId); state.bowlRevealedForRound = roundId;
             }
-
-            const total = dice[0] + dice[1] + dice[2];
-            const winSide = total >= 11 ? 'tai' : 'xiu';
-
+            const total = dice[0] + dice[1] + dice[2], winSide = total >= 11 ? 'tai' : 'xiu';
             document.getElementById('door-' + winSide).classList.add('win-glow');
             renderRoadStrip();
 
             if (state.user && (taiBet > 0 || xiuBet > 0)) {
-                let payout = 0;
-                if (winSide === 'tai' && taiBet > 0) payout += taiBet * 2;
-                if (winSide === 'xiu' && xiuBet > 0) payout += xiuBet * 2;
-
-                const totalStake = taiBet + xiuBet;
-                const net = payout - totalStake;
-
+                const payout = (winSide === 'tai' ? taiBet * 2 : 0) + (winSide === 'xiu' ? xiuBet * 2 : 0);
+                const net = payout - (taiBet + xiuBet);
                 state.user.balance += payout;
-                if (state.user.balance > (state.user.peakBalance || 0)) {
-                    state.user.peakBalance = state.user.balance;
-                }
-
-                if (net > 0) {
-                    SFX.win();
-                    showToast(`🎉 Phiên #${roundId % 10000}: ${winSide === 'tai' ? 'TÀI' : 'XỈU'} (${total}đ) — Thắng +${net.toLocaleString()}!`);
-                } else if (net < 0) {
-                    SFX.lose();
-                    showToast(`Phiên #${roundId % 10000}: ${winSide === 'tai' ? 'TÀI' : 'XỈU'} (${total}đ) — Thua ${Math.abs(net).toLocaleString()}`);
-                } else {
-                    showToast(`Phiên #${roundId % 10000}: Hòa vốn!`);
-                }
-
-                // Clear settled bets
-                if (roundId === state.myBet.roundId) {
-                    state.myBet.tai = 0;
-                    state.myBet.xiu = 0;
-                }
-
-                // Check Achievements
+                state.user.peakBalance = Math.max(state.user.balance, state.user.peakBalance || 0);
+                if (net > 0) { SFX.win(); showToast(`🎉 #${roundId % 10000}: ${winSide.toUpperCase()} (${total}đ) +${net.toLocaleString()}`); }
+                else if (net < 0) { SFX.lose(); showToast(`#${roundId % 10000}: ${winSide.toUpperCase()} (${total}đ) -${Math.abs(net).toLocaleString()}`); }
+                else { showToast(`#${roundId % 10000}: Hòa vốn!`); }
+                if (roundId === state.myBet.roundId) { state.myBet.tai = 0; state.myBet.xiu = 0; }
                 checkAchievements();
-
-                // Auto-refill +200 if balance hits 0
                 if (state.user.balance <= 0 && (state.myBet.tai + state.myBet.xiu) === 0) {
                     state.user.balance = 200;
-                    setTimeout(() => {
-                        SFX.refill();
-                        showToast('🎁 Cạn vốn! Hệ thống tự động hồi +200 cho bạn làm lại cuộc đời', true);
-                        updateHeader();
-                    }, 500);
+                    setTimeout(() => { SFX.refill(); showToast('🎁 Cạn vốn! Tự hồi +200', true); updateHeader(); }, 500);
                 }
-
                 await saveUser(state.user);
                 updateHeader();
             } else {
-                showToast(`Phiên #${roundId % 10000}: ${dice.join('-')} = ${total} • ${winSide === 'tai' ? 'TÀI' : 'XỈU'}`);
+                showToast(`#${roundId % 10000}: ${dice.join('-')} = ${total} • ${winSide.toUpperCase()}`);
             }
         }
 
-        /* ================= BETTING ACTIONS ================= */
         window.selectChip = function(val, btn) {
             state.selectedChip = val;
             document.querySelectorAll('.chip-btn').forEach(b => b.classList.remove('selected'));
@@ -1982,76 +1756,40 @@
 
         window.placeBet = async function(side) {
             if (!state.user) return;
-            if (state.pendingUnsettled) {
-                showToast('Hãy kéo hết bát phiên trước ra để chốt tiền đã!');
-                return;
-            }
-            if (state.currentPhase !== 'BETTING') {
-                showToast('Chỉ đặt cược trong 30 giây đếm ngược!');
-                return;
-            }
+            if (state.pendingUnsettled) { showToast('Hãy kéo hết bát phiên trước ra trước!'); return; }
+            if (state.currentPhase !== 'BETTING') { showToast('Chỉ đặt cược trong 30s đếm ngược!'); return; }
             const amount = state.selectedChip === 'ALLIN' ? state.user.balance : state.selectedChip;
-            if (amount <= 0 || state.user.balance < amount) {
-                showToast('Số dư không đủ cho mức chip này!');
-                return;
-            }
-
-            state.user.balance -= amount;
-            state.myBet.roundId = state.currentRoundId;
-            state.myBet[side] += amount;
-            SFX.chip();
-
-            updateHeader();
-            updateMyBetDisplay();
-            await saveUser(state.user);
-            await syncRoundBet();
+            if (amount <= 0 || state.user.balance < amount) { showToast('Số dư không đủ!'); return; }
+            state.user.balance -= amount; state.myBet.roundId = state.currentRoundId; state.myBet[side] += amount;
+            SFX.chip(); updateHeader(); updateMyBetDisplay();
+            await saveUser(state.user); await syncRoundBet();
         };
 
         window.cancelBets = async function() {
             if (!state.user || state.currentPhase !== 'BETTING') return;
             const refund = state.myBet.tai + state.myBet.xiu;
             if (refund === 0) return;
-            state.user.balance += refund;
-            state.myBet.tai = 0;
-            state.myBet.xiu = 0;
-            SFX.chip();
-            updateHeader();
-            updateMyBetDisplay();
-            await saveUser(state.user);
-            await syncRoundBet();
-            showToast(`Đã hủy cược, hoàn lại ${refund.toLocaleString()}`);
+            state.user.balance += refund; state.myBet.tai = 0; state.myBet.xiu = 0;
+            SFX.chip(); updateHeader(); updateMyBetDisplay();
+            await saveUser(state.user); await syncRoundBet();
+            showToast(`Đã hủy cược, hoàn ${refund.toLocaleString()}`);
         };
 
         async function syncRoundBet() {
             if (!isOnline || !fbUser || !state.user) return;
-            try {
-                const rRef = docPath('rounds', state.currentRoundId);
-                await setDoc(rRef, {
-                    bets: {
-                        [state.user.username]: {
-                            tai: state.myBet.tai,
-                            xiu: state.myBet.xiu
-                        }
-                    }
-                }, { merge: true });
-            } catch (e) {}
+            try { await setDoc(docPath('rounds', state.currentRoundId), { bets: { [state.user.username]: { tai: state.myBet.tai, xiu: state.myBet.xiu } } }, { merge: true }); } catch (e) {}
         }
 
         function updateMyBetDisplay() {
-            const tai = state.pendingUnsettled ? state.pendingUnsettled.tai : state.myBet.tai;
-            const xiu = state.pendingUnsettled ? state.pendingUnsettled.xiu : state.myBet.xiu;
-            document.getElementById('my-tai').textContent = tai.toLocaleString();
-            document.getElementById('my-xiu').textContent = xiu.toLocaleString();
+            document.getElementById('my-tai').textContent = (state.pendingUnsettled ? state.pendingUnsettled.tai : state.myBet.tai).toLocaleString();
+            document.getElementById('my-xiu').textContent = (state.pendingUnsettled ? state.pendingUnsettled.xiu : state.myBet.xiu).toLocaleString();
         }
 
         function updateDoorPools() {
             let pTai = 0, pXiu = 0, cTai = 0, cXiu = 0;
             const rData = state.roundsMap[String(state.currentRoundId)];
             if (rData && rData.bets) {
-                Object.values(rData.bets).forEach(b => {
-                    if (b.tai > 0) { pTai += b.tai; cTai++; }
-                    if (b.xiu > 0) { pXiu += b.xiu; cXiu++; }
-                });
+                Object.values(rData.bets).forEach(b => { if (b.tai > 0) { pTai += b.tai; cTai++; } if (b.xiu > 0) { pXiu += b.xiu; cXiu++; } });
             } else {
                 if (state.myBet.tai > 0) { pTai = state.myBet.tai; cTai = 1; }
                 if (state.myBet.xiu > 0) { pXiu = state.myBet.xiu; cXiu = 1; }
@@ -2062,24 +1800,17 @@
             document.getElementById('cnt-xiu-p').textContent = cXiu;
         }
 
-        /* ================= ACHIEVEMENTS & BADGES INVENTORY ================= */
         function checkAchievements() {
             if (!state.user) return;
-            if (!state.user.badges) state.user.badges = {};
+            state.user.badges = state.user.badges || {};
             const peak = Math.max(state.user.balance, state.user.peakBalance || 0);
             let newest = null;
-            BADGES.forEach(b => {
-                if (peak >= b.milestone && !state.user.badges[b.id]) {
-                    state.user.badges[b.id] = new Date().toLocaleDateString('vi-VN');
-                    newest = b;
-                }
-            });
+            BADGES.forEach(b => { if (peak >= b.milestone && !state.user.badges[b.id]) { state.user.badges[b.id] = new Date().toLocaleDateString('vi-VN'); newest = b; } });
             if (newest) {
                 SFX.fanfare();
                 const ban = document.getElementById('ach-banner');
                 document.getElementById('ach-banner-text').textContent = `${newest.icon} ${newest.name}`;
-                ban.classList.add('show');
-                setTimeout(() => ban.classList.remove('show'), 3600);
+                ban.classList.add('show'); setTimeout(() => ban.classList.remove('show'), 3600);
             }
         }
 
@@ -2087,28 +1818,14 @@
             if (!state.user) return;
             const peak = state.user.peakBalance || state.user.balance;
             document.getElementById('badge-peak-val').textContent = peak.toLocaleString();
-            const grid = document.getElementById('badges-grid');
-            grid.innerHTML = '';
-
+            const grid = document.getElementById('badges-grid'); grid.innerHTML = '';
             BADGES.forEach(b => {
                 const unlockedDate = state.user.badges && state.user.badges[b.id];
                 const isEquipped = state.user.equippedBadge === b.id;
                 const pct = Math.min(100, Math.round((peak / b.milestone) * 100));
                 const card = document.createElement('div');
                 card.className = 'badge-card' + (unlockedDate ? ' unlocked' : '');
-                card.innerHTML = `
-                    <div class="badge-icon">${unlockedDate ? b.icon : '🔒'}</div>
-                    <div class="badge-name">${b.name}</div>
-                    <div class="badge-req">Mốc: ${b.milestone.toLocaleString()}</div>
-                    ${unlockedDate
-                        ? `<div style="font-size:9.5px;color:#4ade80;">Đạt ngày ${unlockedDate}</div>
-                           <button class="equip-btn ${isEquipped ? 'equipped' : ''}" onclick="equipBadge('${b.id}')">
-                               ${isEquipped ? '✓ Đang trang bị' : 'Trang bị'}
-                           </button>`
-                        : `<div class="badge-prog"><div class="badge-prog-fill" style="width:${pct}%;"></div></div>
-                           <div style="font-size:9.5px;color:#94a3b8;">${pct}%</div>`
-                    }
-                `;
+                card.innerHTML = `<div class="badge-icon">${unlockedDate ? b.icon : '🔒'}</div><div class="badge-name">${b.name}</div><div class="badge-req">Mốc: ${b.milestone.toLocaleString()}</div>${unlockedDate ? `<div style="font-size:9.5px;color:#4ade80;">Đạt ${unlockedDate}</div><button class="equip-btn ${isEquipped ? 'equipped' : ''}" onclick="equipBadge('${b.id}')">${isEquipped ? '✓ Đang trang bị' : 'Trang bị'}</button>` : `<div class="badge-prog"><div class="badge-prog-fill" style="width:${pct}%;"></div></div><div style="font-size:9.5px;color:#94a3b8;">${pct}%</div>`}`;
                 grid.appendChild(card);
             });
             document.getElementById('modal-badges').classList.remove('hidden');
@@ -2117,26 +1834,16 @@
         window.equipBadge = async function(badgeId) {
             if (!state.user) return;
             state.user.equippedBadge = state.user.equippedBadge === badgeId ? '' : badgeId;
-            await saveUser(state.user);
-            updateHeader();
-            openBadges();
-            showToast(state.user.equippedBadge ? 'Đã trang bị huy hiệu!' : 'Đã gỡ huy hiệu.');
+            await saveUser(state.user); updateHeader(); openBadges();
         };
 
-        function getBadgeIcon(badgeId) {
-            const b = BADGES.find(x => x.id === badgeId);
-            return b ? b.icon : '';
-        }
+        const getBadgeIcon = (id) => (BADGES.find(x => x.id === id) || {}).icon || '';
 
-        /* ================= ROADMAP (SOI CẦU) ================= */
         function getRecentHistory(count = 24) {
-            const list = [];
-            const lastCompleted = state.bowlRevealedForRound === state.currentRoundId ? state.currentRoundId : state.currentRoundId - 1;
+            const list = [], lastCompleted = state.bowlRevealedForRound === state.currentRoundId ? state.currentRoundId : state.currentRoundId - 1;
             for (let i = count - 1; i >= 0; i--) {
-                const rid = lastCompleted - i;
-                if (rid <= 0) continue;
-                const dice = seededDice(rid);
-                const total = dice[0] + dice[1] + dice[2];
+                const rid = lastCompleted - i; if (rid <= 0) continue;
+                const dice = seededDice(rid), total = dice[0] + dice[1] + dice[2];
                 list.push({ roundId: rid, dice, total, side: total >= 11 ? 'tai' : 'xiu' });
             }
             return list;
@@ -2144,102 +1851,53 @@
 
         function renderRoadStrip() {
             const hist = getRecentHistory(24);
-            let t = 0, x = 0;
-            hist.forEach(h => h.side === 'tai' ? t++ : x++);
-            document.getElementById('road-cnt-t').textContent = t;
-            document.getElementById('road-cnt-x').textContent = x;
-
-            const box = document.getElementById('bead-scroll');
-            box.innerHTML = '';
+            let t = 0, x = 0; hist.forEach(h => h.side === 'tai' ? t++ : x++);
+            document.getElementById('road-cnt-t').textContent = t; document.getElementById('road-cnt-x').textContent = x;
+            const box = document.getElementById('bead-scroll'); box.innerHTML = '';
             hist.forEach((h, idx) => {
                 const el = document.createElement('div');
                 el.className = `bead ${h.side}` + (idx === hist.length - 1 ? ' latest' : '');
-                el.textContent = h.total;
-                el.title = `Phiên #${h.roundId % 10000}: ${h.dice.join('-')} = ${h.total} (${h.side === 'tai' ? 'TÀI' : 'XỈU'})`;
-                box.appendChild(el);
+                el.textContent = h.total; box.appendChild(el);
             });
             box.scrollLeft = box.scrollWidth;
         }
 
         window.openSoiCau = function() {
             const hist = getRecentHistory(30);
-            let t = 0, x = 0;
-            hist.forEach(h => h.side === 'tai' ? t++ : x++);
+            let t = 0, x = 0; hist.forEach(h => h.side === 'tai' ? t++ : x++);
             const pT = hist.length ? Math.round((t / hist.length) * 100) : 0;
             document.getElementById('sc-summary').textContent = `30 phiên gần nhất: ⚫ Tài ${t} (${pT}%) • ⚪ Xỉu ${x} (${100 - pT}%)`;
-
-            // Big Road
             const cols = [];
-            hist.forEach(item => {
-                if (cols.length === 0 || cols[cols.length - 1][0].side !== item.side) cols.push([item]);
-                else cols[cols.length - 1].push(item);
-            });
-            const grid = [];
-            const setG = (c, r, v) => { if (!grid[c]) grid[c] = []; grid[c][r] = v; };
-            const hasG = (c, r) => grid[c] && grid[c][r];
+            hist.forEach(item => { if (!cols.length || cols[cols.length - 1][0].side !== item.side) cols.push([item]); else cols[cols.length - 1].push(item); });
+            const grid = [], setG = (c, r, v) => { if (!grid[c]) grid[c] = []; grid[c][r] = v; }, hasG = (c, r) => grid[c] && grid[c][r];
             let curC = 0;
             cols.forEach(col => {
-                let c = curC;
-                while (hasG(c, 0)) c++;
-                let r = 0;
-                col.forEach((item, i) => {
-                    if (i === 0) setG(c, 0, item);
-                    else if (r < 5 && !hasG(c, r + 1)) { r++; setG(c, r, item); }
-                    else { c++; setG(c, r, item); }
-                });
+                let c = curC; while (hasG(c, 0)) c++; let r = 0;
+                col.forEach((item, i) => { if (i === 0) setG(c, 0, item); else if (r < 5 && !hasG(c, r + 1)) { r++; setG(c, r, item); } else { c++; setG(c, r, item); } });
                 curC++;
             });
-
-            const br = document.getElementById('big-road-grid');
-            br.innerHTML = '';
-            const totalC = Math.max(grid.length + 1, 20);
-            for (let c = 0; c < totalC; c++) {
-                for (let r = 0; r < 6; r++) {
-                    const cell = document.createElement('div');
-                    cell.className = 'br-cell';
-                    const e = grid[c] && grid[c][r];
-                    if (e) cell.innerHTML = `<span class="br-dot ${e.side}">${e.total}</span>`;
-                    br.appendChild(cell);
-                }
+            const br = document.getElementById('big-road-grid'); br.innerHTML = '';
+            for (let c = 0; c < Math.max(grid.length + 1, 20); c++) for (let r = 0; r < 6; r++) {
+                const cell = document.createElement('div'); cell.className = 'br-cell';
+                const e = grid[c] && grid[c][r]; if (e) cell.innerHTML = `<span class="br-dot ${e.side}">${e.total}</span>`;
+                br.appendChild(cell);
             }
-
-            // SVG Line Chart (last 20)
-            const r20 = hist.slice(-20);
-            const W = 560, H = 90, px = 18, py = 14;
+            const r20 = hist.slice(-20), W = 560, H = 90, px = 18, py = 14;
             const mx = i => r20.length <= 1 ? W / 2 : px + (i / (r20.length - 1)) * (W - px * 2);
             const my = v => H - py - ((v - 3) / 15) * (H - py * 2);
             const pts = r20.map((h, i) => `${mx(i)},${my(h.total)}`).join(' ');
             const dots = r20.map((h, i) => `<circle cx="${mx(i)}" cy="${my(h.total)}" r="4.5" fill="${h.side === 'tai' ? '#05080d' : '#fff'}" stroke="${h.side === 'tai' ? '#fef08a' : '#475569'}" stroke-width="1.5"/>`).join('');
-            document.getElementById('sc-chart').innerHTML = `
-                <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:90px;display:block;">
-                    <line x1="0" y1="${my(10.5)}" x2="${W}" y2="${my(10.5)}" stroke="#f5c542" stroke-dasharray="4 3" stroke-opacity="0.5"/>
-                    <polyline fill="none" stroke="#38bdf8" stroke-width="2" points="${pts}"/>
-                    ${dots}
-                </svg>
-            `;
-
-            // Table
-            const tb = document.getElementById('sc-tbody');
-            tb.innerHTML = '';
+            document.getElementById('sc-chart').innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:90px;display:block;"><line x1="0" y1="${my(10.5)}" x2="${W}" y2="${my(10.5)}" stroke="#f5c542" stroke-dasharray="4 3" stroke-opacity="0.5"/><polyline fill="none" stroke="#38bdf8" stroke-width="2" points="${pts}"/>${dots}</svg>`;
+            const tb = document.getElementById('sc-tbody'); tb.innerHTML = '';
             hist.slice(-20).reverse().forEach(h => {
                 const tr = document.createElement('tr');
-                tr.innerHTML = `
-                    <td>#${h.roundId % 10000}</td>
-                    <td>${h.dice.join(' - ')}</td>
-                    <td><strong>${h.total}</strong></td>
-                    <td style="color:${h.side === 'tai' ? '#fef08a' : '#e2e8f0'};font-weight:900;">${h.side === 'tai' ? '⚫ TÀI' : '⚪ XỈU'}</td>
-                `;
+                tr.innerHTML = `<td>#${h.roundId % 10000}</td><td>${h.dice.join(' - ')}</td><td><strong>${h.total}</strong></td><td style="color:${h.side === 'tai' ? '#fef08a' : '#e2e8f0'};font-weight:900;">${h.side === 'tai' ? '⚫ TÀI' : '⚪ XỈU'}</td>`;
                 tb.appendChild(tr);
             });
-
             document.getElementById('modal-soicau').classList.remove('hidden');
         };
 
-        /* ================= LEADERBOARD ================= */
-        window.openLeaderboard = function() {
-            renderLeaderboard();
-            document.getElementById('modal-lb').classList.remove('hidden');
-        };
+        window.openLeaderboard = function() { renderLeaderboard(); document.getElementById('modal-lb').classList.remove('hidden'); };
         window.switchLbTab = function(tab) {
             state.lbTab = tab;
             document.getElementById('lb-tab-bal').classList.toggle('active', tab === 'bal');
@@ -2248,80 +1906,37 @@
         };
 
         function renderLeaderboard() {
-            const list = Object.values(state.allUsers);
-            if (state.lbTab === 'bal') list.sort((a, b) => (b.balance || 0) - (a.balance || 0));
-            else list.sort((a, b) => (b.peakBalance || 0) - (a.peakBalance || 0));
-
-            const now = Date.now();
-            const tb = document.getElementById('lb-tbody');
-            tb.innerHTML = '';
+            const list = Object.values(state.allUsers).sort((a, b) => (state.lbTab === 'bal' ? (b.balance || 0) - (a.balance || 0) : (b.peakBalance || 0) - (a.peakBalance || 0)));
+            const now = Date.now(), tb = document.getElementById('lb-tbody'); tb.innerHTML = '';
             list.slice(0, 30).forEach((u, i) => {
-                const online = (now - (u.lastSeen || 0)) < 90000;
-                const bCount = u.badges ? Object.keys(u.badges).length : 0;
-                const icon = getBadgeIcon(u.equippedBadge);
-                const rankCls = i === 0 ? 'rank-1' : i === 1 ? 'rank-2' : i === 2 ? 'rank-3' : '';
+                const online = (now - (u.lastSeen || 0)) < 90000, icon = getBadgeIcon(u.equippedBadge);
                 const tr = document.createElement('tr');
-                tr.innerHTML = `
-                    <td class="${rankCls}">#${i + 1}</td>
-                    <td style="text-align:left;font-weight:800;">${icon ? icon + ' ' : ''}${u.username}</td>
-                    <td style="color:#fef08a;font-weight:900;">${(u.balance || 0).toLocaleString()}</td>
-                    <td>${(u.peakBalance || 0).toLocaleString()}</td>
-                    <td>🏅 ${bCount}</td>
-                    <td>${online ? '<span style="color:#4ade80;">● Online</span>' : '<span style="color:#64748b;">Offline</span>'}</td>
-                `;
+                tr.innerHTML = `<td class="${i === 0 ? 'rank-1' : i === 1 ? 'rank-2' : i === 2 ? 'rank-3' : ''}">#${i + 1}</td><td style="text-align:left;font-weight:800;">${icon ? icon + ' ' : ''}${u.username}</td><td style="color:#fef08a;font-weight:900;">${(u.balance || 0).toLocaleString()}</td><td>${(u.peakBalance || 0).toLocaleString()}</td><td>🏅 ${u.badges ? Object.keys(u.badges).length : 0}</td><td>${online ? '<span style="color:#4ade80;">● Online</span>' : '<span style="color:#64748b;">Offline</span>'}</td>`;
                 tb.appendChild(tr);
             });
         }
 
-        /* ================= LIVE CHAT ================= */
         window.sendChat = async function() {
             if (!state.user) return;
-            const inp = document.getElementById('chat-input');
-            const text = inp.value.trim();
-            if (!text) return;
-            inp.value = '';
-            await pushChatMessage(text);
+            const inp = document.getElementById('chat-input'), text = inp.value.trim();
+            if (!text) return; inp.value = ''; await pushChatMessage(text);
         };
-
-        window.sendQuickEmoji = async function(emo) {
-            if (!state.user) return;
-            await pushChatMessage(emo);
-        };
+        window.sendQuickEmoji = async function(emo) { if (state.user) await pushChatMessage(emo); };
 
         async function pushChatMessage(text) {
-            const msg = {
-                username: state.user.username,
-                badge: getBadgeIcon(state.user.equippedBadge),
-                text,
-                ts: Date.now()
-            };
-            if (isOnline && fbUser) {
-                await addDoc(colPath('chat'), msg);
-            } else {
-                state.chatMessages.push(msg);
-                if (state.chatMessages.length > 80) state.chatMessages.shift();
-                lsSet(LS_CHAT, state.chatMessages);
-                renderChat();
-            }
+            const msg = { username: state.user.username, badge: getBadgeIcon(state.user.equippedBadge), text, ts: Date.now() };
+            if (isOnline && fbUser) { await addDoc(colPath('chat'), msg); }
+            else { state.chatMessages.push(msg); if (state.chatMessages.length > 80) state.chatMessages.shift(); lsSet(LS_CHAT, state.chatMessages); renderChat(); }
         }
 
         function renderChat() {
-            const feed = document.getElementById('chat-feed');
-            feed.innerHTML = '';
+            const feed = document.getElementById('chat-feed'); feed.innerHTML = '';
             state.chatMessages.forEach(m => {
                 const div = document.createElement('div');
-                const isMine = state.user && m.username === state.user.username;
-                div.className = 'chat-msg' + (isMine ? ' mine' : '');
+                div.className = 'chat-msg' + (state.user && m.username === state.user.username ? ' mine' : '');
                 const time = new Date(m.ts || Date.now()).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
-                div.innerHTML = `
-                    <div class="chat-meta">
-                        <span class="chat-user">${m.badge ? m.badge + ' ' : ''}${m.username}</span>
-                        <span class="chat-time">${time}</span>
-                    </div>
-                    <div></div>
-                `;
-                div.lastElementChild.textContent = m.text;
-                feed.appendChild(div);
+                div.innerHTML = `<div class="chat-meta"><span class="chat-user">${m.badge ? m.badge + ' ' : ''}${m.username}</span><span class="chat-time">${time}</span></div><div></div>`;
+                div.lastElementChild.textContent = m.text; feed.appendChild(div);
             });
             feed.scrollTop = feed.scrollHeight;
         }
@@ -2329,10 +1944,7 @@
         window.toggleMobileChat = function() {
             state.mobileChatOpen = !state.mobileChatOpen;
             document.getElementById('chat-col').classList.toggle('open', state.mobileChatOpen);
-            if (state.mobileChatOpen) {
-                state.unreadChat = 0;
-                updateUnreadBadge();
-            }
+            if (state.mobileChatOpen) { state.unreadChat = 0; updateUnreadBadge(); }
         };
 
         function updateUnreadBadge() {
@@ -2341,7 +1953,6 @@
             dot.classList.toggle('show', state.unreadChat > 0);
         }
 
-        /* ================= UTILITIES ================= */
         function updateHeader() {
             if (!state.user) return;
             document.getElementById('hdr-badge').textContent = getBadgeIcon(state.user.equippedBadge);
@@ -2350,48 +1961,25 @@
         }
 
         function updateOnlineCount() {
-            const now = Date.now();
-            const cnt = Math.max(1, Object.values(state.allUsers).filter(u => (now - (u.lastSeen || 0)) < 90000).length);
+            const now = Date.now(), cnt = Math.max(1, Object.values(state.allUsers).filter(u => (now - (u.lastSeen || 0)) < 90000).length);
             document.getElementById('online-pill').textContent = `● ${cnt} online`;
         }
 
-        window.toggleSound = function() {
-            SFX.enabled = !SFX.enabled;
-            document.getElementById('btn-sound').textContent = SFX.enabled ? '🔊' : '🔇';
-        };
-
-        window.closeModal = function(id) {
-            document.getElementById(id).classList.add('hidden');
-        };
+        window.toggleSound = function() { SFX.enabled = !SFX.enabled; document.getElementById('btn-sound').textContent = SFX.enabled ? '🔊' : '🔇'; };
+        window.closeModal = function(id) { document.getElementById(id).classList.add('hidden'); };
 
         function showToast(msg, isRescue = false) {
             const t = document.getElementById('toast');
-            t.textContent = msg;
-            t.className = 'toast show' + (isRescue ? ' rescue' : '');
-            clearTimeout(t._t);
-            t._t = setTimeout(() => t.classList.remove('show'), isRescue ? 3400 : 2200);
+            t.textContent = msg; t.className = 'toast show' + (isRescue ? ' rescue' : '');
+            clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('show'), isRescue ? 3400 : 2200);
         }
 
-        /* ================= BOOTSTRAP ================= */
         window.addEventListener('DOMContentLoaded', async () => {
             await initFirebase();
-
-            // Auto-restore login session
             const savedUser = lsGet(LS_SESS, null);
-            if (savedUser) {
-                const u = await fetchUser(savedUser);
-                if (u) loginSuccess(u);
-            }
-
-            // Heartbeat for online status
-            setInterval(() => {
-                if (state.user) saveUser(state.user);
-            }, 35000);
-
-            // Synced global 30s loop
-            renderRoadStrip();
-            tickGameLoop();
-            setInterval(tickGameLoop, 250);
+            if (savedUser) { const u = await fetchUser(savedUser); if (u) loginSuccess(u); }
+            setInterval(() => { if (state.user) saveUser(state.user); }, 35000);
+            renderRoadStrip(); tickGameLoop(); setInterval(tickGameLoop, 250);
         });
     </script>
 </body>
